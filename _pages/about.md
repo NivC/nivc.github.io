@@ -15,9 +15,9 @@ You can also check my personal [site](https://nivc.github.io/riddles/) with some
 News
 --------
 
-- I joined the [ECE faculty at the Technion](https://ece.technion.ac.il/) in October 2026. If you are interested in working with me, check out the [Prospective Students](/students/) page!
-
 - Our work [TANGO: Watermarking Masked Diffusion Language Models in Token Pairs](https://arxiv.org/abs/2609.35224) will be presented at *ICLR 2027*.
+
+- I joined the [ECE faculty at the Technion](https://ece.technion.ac.il/) in October 2026. If you are interested in working with me, check out the [Prospective Students](/students/) page!
 
 - Our work [On the Robustness of Watermarking for Autoregressive Image Generation](https://arxiv.org/abs/2604.11720) will be presented in *NeurIPS 2026*.
 
