@@ -120,11 +120,12 @@
       .author__urls { background: transparent; }
     }
 
-    /* Keep the original institutional artwork legible without recoloring it. */
-    .masthead__logo {
-      background: #fff;
-      outline: 4px solid #fff;
-      border-radius: 2px;
+    /* Light lettering and blue accents blend into the dark header. Screen
+       blending also hides any white background pixels after inversion. */
+    .masthead__logo img {
+      filter: invert(1) hue-rotate(180deg);
+      mix-blend-mode: screen;
+      opacity: 0.9;
     }
 
     .masthead__logo:focus-visible {
