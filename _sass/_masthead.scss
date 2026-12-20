@@ -41,8 +41,15 @@
 }
 
 .masthead__menu {
+  display: flex;
+  align-items: center;
   flex: 1;
   min-width: 0;
+
+  .greedy-nav {
+    flex: 1;
+    min-width: 0;
+  }
 
   ul {
     margin: 0;
